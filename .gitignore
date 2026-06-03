@@ -1,0 +1,11 @@
+venv/
+__pycache__/
+*.pyc
+
+output/
+*.avi
+*.mp4
+
+yolov8n.pt
+
+.env
